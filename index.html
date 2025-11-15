@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Divya ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Poppins", sans-serif;
+        overflow-x: hidden;
+        text-align: center;
+    }
+
+    #startBtn {
+        font-size: 2rem;
+        padding: 20px 40px;
+        background: white;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        animation: pulse 1.5s infinite alternate;
+        box-shadow: 0 0 20px rgba(255,255,255,0.7);
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        100% { transform: scale(1.15); }
+    }
+
+    #messages {
+        display: none;
+        font-size: 1.6rem;
+        color: #fff;
+        padding: 20px;
+        animation: fadeIn ease 1s;
+        width: 100%;
+        height: 100%;
+        overflow-y: auto;
+        line-height: 2rem;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<button id="startBtn">💖 Click me to be Surprised 💖</button>
+
+<div id="messages"></div>
+
+<script>
+    document.getElementById("startBtn").addEventListener("click", () => {
+        const btn = document.getElementById("startBtn");
+        const msgBox = document.getElementById("messages");
+
+        btn.style.display = "none";
+        msgBox.style.display = "block";
+
+        let text = "";
+        for (let i = 0; i < 10000; i++) {
+            text += `I am sorry a pottidana ❤️ Sorry 😔  <br>`;
+        }
+
+        msgBox.innerHTML = text;
+    });
+</script>
+
+</body>
+</html>
